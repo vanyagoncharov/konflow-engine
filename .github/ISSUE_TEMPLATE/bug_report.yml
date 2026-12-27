@@ -1,0 +1,72 @@
+name: Отказ (код 10) или расхождение XML
+description: Сообщить о неподдерживаемой форме/структуре, коде 10 или отличии выгрузки от штатной платформы 1С
+title: "[1C 8.X] Краткое описание кейса"
+labels: ["bug", "format"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за тест на реальной конфигурации! Пожалуйста, не прикрепляйте коммерческие конфигурации целиком, пароли и персональные данные — обычно достаточно фрагмента `--json-report` и обезличенного примера (или минимального синтетического `.cf`/`.cfe`/`.epf`).
+
+  - type: dropdown
+    id: source
+    attributes:
+      label: Источник выгрузки
+      options:
+        - "Файл .cf (cf-export)"
+        - "Расширение .cfe (cf-export)"
+        - "Внешняя обработка/отчёт .epf/.erf (cf-export)"
+        - "Файловая база 1Cv8.1CD (dump / changes)"
+        - "Серверная база MS SQL (dump / changes)"
+    validations:
+      required: true
+
+  - type: input
+    id: platform
+    attributes:
+      label: Версия платформы 1С и формат XML
+      placeholder: "например: 8.3.27.2214 (2.20) или 8.5.1.1529 (2.21)"
+    validations:
+      required: true
+
+  - type: input
+    id: config_info
+    attributes:
+      label: Конфигурация и режим совместимости
+      placeholder: "например: УТ 11.6.x, ERP 2.6.x или нетиповая, режим совместимости 8.3.27"
+    validations:
+      required: false
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Команда запуска (без паролей!)
+      placeholder: "konflow-engine.exe cf-export --file=... --platform-version=8.5.1.1529 --compare=... --no-write --json-report=report.json"
+      render: powershell
+    validations:
+      required: true
+
+  - type: input
+    id: exit_code
+    attributes:
+      label: Код возврата
+      placeholder: "0 / 10 / 1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: json_report
+    attributes:
+      label: Содержимое --json-report или список отличий --compare
+      placeholder: "Вставьте текст reason/error и первые строки отличий (обезличьте имена, если нужно)"
+      render: json
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Дополнительно
+      description: Если есть минимальный обезличенный пример (форма, `.epf`, фрагмент XML эталона), приложите или опишите.
+    validations:
+      required: false

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Konflow — Git для 1С без хранилища и без EDT"
+    url: https://konflow.ru/
+    about: "Windows-приложение поверх konflow-engine: ветки, умное слияние BSL/XML, Центр обновлений поставщика, релизы CF/CFU/CFE. 30 дней бесплатно (до 9 мест) · оферта на konflow.ru/terms."
+  - name: "Telegram-канал Konflow"
+    url: https://t.me/konflow_ru
+    about: "Обновления движка, замеры, разборы подводных камней 1С 8.3/8.5 и новости релизов."
