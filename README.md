@@ -5,7 +5,9 @@
 > Движок разрабатывается на Rust как часть **[Konflow](https://konflow.ru/)** — Windows-приложения для командной разработки 1С через Git без хранилища и без EDT.  
 > Здесь публикуется готовый консольный бинарник (`konflow-engine.exe`), чтобы любой мог прогнать его на своих конфигурациях, проверить цифры байт в байт против `ibcmd` и при желании прислать кейсы по нетиповым формам или `8.5.1`.
 
-[Скачать релиз](../../releases) · [Попробовать Konflow (30 дней бесплатно)](https://konflow.ru/) · [Оферта](https://konflow.ru/terms) · [Telegram-канал](https://t.me/konflow_ru) · [Сообщить о кейсе / коде 10](../../issues/new/choose)
+[Скачать релиз](../../releases) · [Статья на Инфостарте](https://infostart.ru/1c/articles/2892543/) · [Попробовать Konflow (30 дней бесплатно)](https://konflow.ru/) · [Оферта](https://konflow.ru/terms) · [Telegram-канал](https://t.me/konflow_ru) · [Сообщить о кейсе / коде 10](../../issues/new/choose)
+
+[![Инфостарт](https://infostart.ru/bitrix/templates/sandbox_empty/assets/tpl/abo/img/logo.svg)](https://infostart.ru/1c/articles/2892543/)
 
 ---
 
